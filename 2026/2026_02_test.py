@@ -149,6 +149,11 @@ def test_distance():
     assert calc_distance("o") == 1
     assert calc_distance("r") == 6
     assert calc_distance("or") == 6
+    # Examples from Part 1
+    assert calc_distance("obbvb") == 16
+    assert calc_distance("roygbv") == 11
+    assert calc_distance("vbgyor") == 30
+    assert calc_distance("vvvvvv") == 35
     # My input
     assert calc_distance(RAW_INPUT) == 3660
 
